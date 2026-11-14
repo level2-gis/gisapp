@@ -89,7 +89,7 @@ var TR = {
     measurementProfileMoveHint: "Premakni kazalec po profilu za prikaz podrobnosti.",
     measurementProfileDistance: "Razdalja",
     measurementProfileElevation: "Višina",
-    measurementProfileNextSlope: "Naklon naslednjega odseka",
+    measurementProfileNextSlope: "Naklon",
     measurementProfileNoData: "ni podatka",
     measurementProfileUnavailable: "Odgovor ne vsebuje uporabnega profila terena.",
     measurementProfileCreateError: "Profila terena ni mogoče izdelati.",
