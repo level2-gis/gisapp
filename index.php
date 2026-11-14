@@ -361,7 +361,7 @@ if ($login_check->setUserProj($helpers->getMapFromUrl())) {
 
 
     <script type="text/javascript" src="client/site/libs/geoext/script/GeoExt.js?v=20160303"></script>
-    <script type="text/javascript" src="client/site/libs/line-profile.js?v=20260920"></script>
+    <script type="text/javascript" src="client/site/libs/line-profile.js?v=20261114"></script>
     <!--                DEBUG-->
     <!--                <script type="text/javascript" src="../geoext/lib/GeoExt.js"></script>-->
 
